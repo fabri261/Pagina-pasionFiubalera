@@ -10,7 +10,7 @@ Aplicación web *full-stack* desarrollada en equipo que permite explorar las 5 p
 
 * **Frontend:** HTML5, CSS3, JavaScript (consumo de API REST mediante `fetch`).
 * **Backend:** Python, Flask.
-* **Base de Datos:** SQL (operaciones CRUD completas sobre ligas, equipos y jugadores).
+* **Base de Datos:** PostgreSQL (SQLAlchemy) (operaciones CRUD completas sobre ligas, equipos y jugadores).
 
 ---
 
