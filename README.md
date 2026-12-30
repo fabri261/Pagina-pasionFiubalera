@@ -1,26 +1,63 @@
-# Pasion Fiubalera
-En este proyecto se realizo una pagina web, en la cual se cargaron las 5 principales ligas del mundo, con sus mejores equipos y sus respectivos jugadores. Esta pagina se enlaza con una base de datos, por lo cual van a poder agregar, eliminar y modificar los jugadores de cada equipo.
+# Pasión Fiubalera — Gestión de Ligas y Equipos de Fútbol
 
-## Instalacion
-```bash
-python3 -m venv venv
-source venv/bin/activate
-"Clona el resopisotorio"  
-pip install -r requirements.txt
-```
+Aplicación web *full-stack* desarrollada en equipo que permite explorar las 5 principales ligas de fútbol del mundo, consultar sus clubes y administrar planteles completos (alta, baja y modificación de jugadores) conectados a una base de datos relacional.
 
-## Utilizacion
-Para poder utilizar la pagina web, debemos levantar el servidor web local y el Flask en nuestra PC, por lo que ejecutaremos las siguientes lineas de codigo:  
-```bash
-"Para el servidor web:"
-cd frontend
-python -m http.server
-"Para levantar el servidor del Flask:"
-cd backend
-python main.py
-```
+* **Autor (Frontend):** Fabricio Valentin Egidi Blunda ([LinkedIn](https://www.linkedin.com/in/fabricio-valent%C3%ADn-egidi-blunda/))
 
-## Creditos
-Tomas Goncalves Rei  
-Carola Sciaini  
-Fabricio Egidi Blunda  
+---
+
+## Tecnologías Utilizadas
+
+* **Frontend:** HTML5, CSS3, JavaScript (consumo de API REST mediante `fetch`).
+* **Backend:** Python, Flask.
+* **Base de Datos:** SQL (operaciones CRUD completas sobre ligas, equipos y jugadores).
+
+---
+
+## Funcionalidades Principales
+
+* **Exploración por ligas y clubes:** Navegación estructurada por las 5 grandes ligas europeas y visualización dinámica de los planteles de cada equipo.
+* **Gestión de jugadores (CRUD):** Creación, edición y eliminación de jugadores en tiempo real con persistencia en base de datos.
+* **Arquitectura cliente-servidor:** Comunicación desacoplada entre el frontend estático y la API desarrollada en Flask.
+
+---
+
+## Mi Rol en el Proyecto (Frontend)
+
+* Diseño y maquetación de la interfaz de usuario, vistas de ligas, tarjetas de equipos y formularios de gestión de jugadores.
+* Implementación de la lógica del lado del cliente en JavaScript para consumir los *endpoints* del backend en Flask y actualizar dinámicamente el DOM sin recargar la página.
+
+---
+
+## Instalación y Ejecución Local
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/fabri261/Pagina-pasionFiubalera.git
+   cd Pagina-pasionFiubalera
+   ```
+
+2. **Crear entorno virtual e instalar dependencias:**
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate   # En Windows: venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+3. **Iniciar el servidor backend (Flask) y el servidor web local:**
+   En una terminal, levanta la API:
+   ```bash
+   python main.py
+   ```
+   En una segunda terminal, levanta el frontend:
+   ```bash
+   python -m http.server
+   ```
+
+---
+
+## Equipo de Desarrollo
+
+* **Fabricio Egidi Blunda** — Desarrollo Frontend
+* **Tomas Goncalves Rei**
+* **Carola Sciaini**
